@@ -58,3 +58,7 @@ CLR itself is mostly a runtime; run downstream HIP/OpenCL™ tests or the ROCm v
 - A full ROCm stack (especially `rocm-llvm-dev`) must be installed before building.
 - Building inside the `rocm-systems` super-project is the recommended path; standalone builds need manually cloned `HIP` common headers.
 - The README clone URL points to `ROCm/rocm-systems`; the actual CLR code is under `projects/clr` in that super-project.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
